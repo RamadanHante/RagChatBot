@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Private user data created while the app runs
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/*
+!server/data/.gitkeep
+chroma_data/
+
+# Build output and logs
+dist/
+*.log
+.DS_Store
